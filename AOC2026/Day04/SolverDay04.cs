@@ -83,7 +83,7 @@ namespace Solutions
             return true;
         }
 
-        int GenerateInstructions(List<(char,int)> constraints, ref List<char> Keys)
+        int GenerateInstructions(List<(char,int)> constraints)
         {
             int currentLength = 1;
             while(true)
@@ -126,10 +126,8 @@ namespace Solutions
                 }
             }
 
-            List<char> keys = new List<char>() { 'r', 'o', 'y', 'g', 'b', 'v' };
-
             //Solve
-            long result = GenerateInstructions(constraints, ref keys);
+            long result = GenerateInstructions(constraints);
 
             return result;
         }
