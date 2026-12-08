@@ -44,10 +44,13 @@ namespace Solutions
             {
                 Console.Write(i.Key + ": ");
                 int cur = 0;
+                int lastDiff = 0;
                 foreach(var v in i.Value)
                 {
-                    Console.Write((v - cur) + ",");
+                    int diff = v - cur;
+                    Console.Write((diff) - lastDiff + ",");
                     cur = v;
+                    lastDiff = diff;
                 }
                 Console.WriteLine();
             }
